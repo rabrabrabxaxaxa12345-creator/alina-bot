@@ -13,7 +13,7 @@ BOT_TOKEN = "9201639489:AAG7zvJ1-YTah8UzlzcO2ynDMJkvu9V5-yA"
 API_KEY = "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"
 BASE_URL = "https://openrouter.ai/api/v1"
 
-MODEL = "cognitivecomputations/dolphin-llama-3.1-70b"
+MODEL = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 
 CREATOR_IDS = [8048882934]
 MESSAGE_COST = 1
