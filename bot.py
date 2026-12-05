@@ -1,6 +1,5 @@
 import asyncio
 import logging
-import os
 import json
 import sqlite3
 from aiogram import Bot, Dispatcher, types, F
